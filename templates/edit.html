@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Dog</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Edit Sub-breeds for {{ breed }}</h1>
+
+    <form method="POST">
+      <div class="mb-3">
+        <label>Sub-breeds (write with commas)</label>
+        <textarea name="sub_breeds" rows="4" class="form-control">{{ sub_breeds | join(', ') }}</textarea>
+      </div>
+
+      <a href="/" class="btn btn-secondary">Cancel</a>
+      <button type="submit" class="btn btn-primary">Save</button>
+    </form>
+  </div>
+
+</body>
+</html>
